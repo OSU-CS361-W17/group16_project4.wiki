@@ -11,7 +11,7 @@ As a user I want to have an easy mode so that I will be able to beat the compute
 * Computer Ships remain the same position in easy mode from game to game
 * Ensure that the Computer can win the game 
 * A new spot changes color to indicate a hit or miss each time the computer fires
-* AI firing appears to be in a pattern
+* AI firing appears to be the correct set pattern
 * Easy mode is selected when the game starts and does the things in the tests listed above
 
 # HARD MODE
