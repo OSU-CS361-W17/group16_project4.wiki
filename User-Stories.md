@@ -15,8 +15,18 @@ As a user I want to have an easy mode so that I will be able to beat the compute
 * Easy mode is selected when the game starts and does the things in the tests listed above
 
 # HARD MODE
+As a user I want to have a hard mode so that I will be able to have some challenge while playing against computer.
+
 ## Conversation:
+* In this mode, computer will randomly place the ships.
+* Once AI land a shot, it will continue fire till the ship sink.
+* AI won`t fire at the location shot before.
+
 ## Confirmation:
+* Computer ships placement changes without overlapping.
+* AI fires randomly before hitting a target or after sinking the ship.
+* Other remain the same as Easy mode.
+* Hard mode is selected when the game starts and does the things in the tests listed above
 
 # SOMETHING ELSE
 ## Conversation:
