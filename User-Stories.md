@@ -28,6 +28,16 @@ As a user I want to have a hard mode so that I will be able to have some challen
 * Other remain the same as Easy mode.
 * Hard mode is selected when the game starts and does the things in the tests listed above
 
-# SOMETHING ELSE
+# Front-end Easy/Hard mode - Jacob Geddings
+As a user I want to be able to choose my game setting so that I can have greater variety in my games.
+
 ## Conversation:
+* User selects the difficulty they want to play at
+* Difficulty is defaulted to easy
+* Once decision is made the option is removed to change the setting
+* Game mode is passed to back-end to alter game state
+
 ## Confirmation:
+* Player is able to pick a mode
+* Once locked-in prevent difficulty from changing
+* Ensure default selection is easy
