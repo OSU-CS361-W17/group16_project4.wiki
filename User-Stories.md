@@ -14,7 +14,7 @@ As a user I want to have an easy mode so that I will be able to beat the compute
 * AI firing appears to be the correct set pattern
 * Easy mode is selected when the game starts and does the things in the tests listed above
 
-# HARD MODE
+# HARD MODE - Jiayu Han
 As a user I want to have a hard mode so that I will be able to have some challenge while playing against computer.
 
 ## Conversation:
